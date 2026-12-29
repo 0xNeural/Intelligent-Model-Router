@@ -1,0 +1,7 @@
+:root { --bg: #ffffff; --text: #222222; }
+body { background: var(--bg); color: var(--text); font-family: sans-serif; }
+.card { padding: 12px; border: 1px solid #dddddd; border-radius: 4px; }
+.button { padding: 8px 14px; border: 0; color: #ffffff; }
+.button-primary { background: #888888; }
+.button-danger { background: #cc2222; }
+.nav { display: flex; gap: 12px; }

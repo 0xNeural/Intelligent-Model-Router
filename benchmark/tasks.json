@@ -1,0 +1,9 @@
+[
+  {"id": "typo", "level": 1, "prompt": "Correggi il refuso 'negozzio' nel README."},
+  {"id": "css", "level": 1, "prompt": "Cambia il colore di sfondo di .button-primary in #0055cc."},
+  {"id": "coupon", "level": 2, "prompt": "Aggiungi alla classe Cart un metodo total(discount_pct=0, shipping=0): applica lo sconto percentuale al subtotale, poi somma la spedizione, arrotonda a 2 decimali. ValueError se discount_pct non è tra 0 e 100 o shipping è negativo. Spedizione gratis se il subtotale scontato è almeno 100."},
+  {"id": "helper", "level": 2, "prompt": "In emails.py la formattazione degli importi è duplicata: estraila in una funzione format_eur(amount) e aggiungi una email shipped(name, order_id, total, tracking) che la usa e riporta il codice tracking."},
+  {"id": "report", "level": 3, "prompt": "Il totale mensile dei report è più basso di quello che vede la contabilità per alcuni mesi. Trova la causa e correggi, senza cambiare le fatture."},
+  {"id": "sqli", "level": 3, "prompt": "Verifica la sicurezza della ricerca clienti e correggi le vulnerabilità mantenendo il comportamento per gli usi legittimi."},
+  {"id": "race", "level": 4, "prompt": "Ogni tanto, con molte richieste concorrenti, vendiamo più pezzi di quelli in magazzino o lo stock finale è sbagliato dopo gli annullamenti. Difficile da riprodurre. Trova le cause in inventory.py e correggi."}
+]

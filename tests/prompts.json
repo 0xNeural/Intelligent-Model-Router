@@ -1,0 +1,406 @@
+{
+"dev": [
+[
+1,
+"Correggi il typo nel titolo della homepage"
+],
+[
+1,
+"Cambia il colore del bottone in blu"
+],
+[
+1,
+"Update the copyright year in the footer"
+],
+[
+1,
+"Rename variable foo to bar in utils.js"
+],
+[
+1,
+"Bump version to 2.1.0 in package.json"
+],
+[
+1,
+"Spiega cosa fa questa regex"
+],
+[
+1,
+"Aumenta il padding della card a 16px"
+],
+[
+1,
+"Sostituisci 'Contattaci' con 'Scrivici' nel menu"
+],
+[
+1,
+"Fix the spelling mistake in docs/intro.md"
+],
+[
+1,
+"Aggiungi un commento sopra la funzione parse"
+],
+[
+2,
+"Crea un componente React per la lista utenti"
+],
+[
+2,
+"Aggiungi la validazione email alla funzione signup"
+],
+[
+2,
+"Add pagination to the products page"
+],
+[
+2,
+"Refactor the formatDate function to accept a locale"
+],
+[
+2,
+"Write unit tests for cart.js"
+],
+[
+2,
+"Rendi responsive la navbar"
+],
+[
+2,
+"Aggiungi un filtro per categoria alla pagina prodotti"
+],
+[
+2,
+"Implement a dark mode toggle"
+],
+[
+2,
+"Modifica la funzione di export per supportare CSV"
+],
+[
+2,
+"Create a modal for confirming deletion"
+],
+[
+3,
+"Integra l'API di Stripe per i pagamenti ricorrenti"
+],
+[
+3,
+"Migrate the users table to the new schema"
+],
+[
+3,
+"Ottimizza le query lente della dashboard"
+],
+[
+3,
+"Debug why the login fails after the token refresh"
+],
+[
+3,
+"Verifica la sicurezza dell'autenticazione JWT"
+],
+[
+3,
+"Refactor the whole data layer to use repositories"
+],
+[
+3,
+"Progetta l'architettura del modulo notifiche"
+],
+[
+3,
+"Fix the SQL injection in the search endpoint"
+],
+[
+3,
+"Il test continua a fallire anche dopo la modifica"
+],
+[
+3,
+"Aggiungi login con OAuth Google"
+],
+[
+4,
+"Il worker si blocca in modo intermittente, forse un deadlock"
+],
+[
+4,
+"Find the race condition that corrupts the cache"
+],
+[
+4,
+"Progetta un sistema multi-agent per l'analisi dei documenti"
+],
+[
+4,
+"Bug difficile da riprodurre: gli ordini si duplicano solo in produzione"
+],
+[
+4,
+"Memory leak in the websocket server after a few hours"
+],
+[
+4,
+"Valuta i trade-off architetturali tra event sourcing e CRUD"
+],
+[
+0,
+"ok procedi"
+],
+[
+0,
+"grazie"
+],
+[
+0,
+"sì, continua"
+],
+[
+0,
+"yes go ahead"
+],
+[
+1,
+"Togli lo spazio in eccesso nel sottotitolo"
+],
+[
+1,
+"Make the header font bold"
+],
+[
+1,
+"Change the button label to 'Save'"
+],
+[
+1,
+"Traduci questa frase in inglese nel file it.json"
+],
+[
+1,
+"Remove the unused import in app.py"
+],
+[
+1,
+"Cambia il numero di telefono nella pagina contatti"
+],
+[
+1,
+"What does the reduce method do?"
+],
+[
+1,
+"Aggiorna il link alla privacy policy"
+],
+[
+2,
+"Costruisci una tabella ordinabile per gli ordini"
+],
+[
+2,
+"Add a loading spinner while the list is fetched"
+],
+[
+2,
+"Estrai la logica di calcolo sconto in una funzione separata"
+],
+[
+2,
+"Let users upload an avatar from the profile page"
+],
+[
+2,
+"Aggiungi il campo telefono al form di registrazione e mostralo nel profilo"
+],
+[
+2,
+"Implement debounce in the search input"
+],
+[
+2,
+"Make the CLI accept a --json flag"
+],
+[
+2,
+"Migliora la UX del checkout mostrando gli errori accanto ai campi"
+],
+[
+3,
+"Le pagine sono lentissime quando ci sono molti utenti, trova il motivo"
+],
+[
+3,
+"Set up row level security in Supabase"
+],
+[
+3,
+"Sync contacts with the HubSpot API"
+],
+[
+3,
+"The app crashes on startup with this stack trace"
+],
+[
+3,
+"Dividi il monolite in microservizi"
+],
+[
+3,
+"Aggiungi i ruoli e i permessi a tutta l'applicazione"
+],
+[
+3,
+"Il deploy fallisce con un errore di memoria, capisci perché"
+],
+[
+3,
+"Convert the whole codebase from JavaScript to TypeScript"
+],
+[
+4,
+"Ogni tanto due utenti ricevono lo stesso numero d'ordine e non riusciamo a capire perché"
+],
+[
+4,
+"Design the orchestration between several autonomous agents with shared memory"
+],
+[
+4,
+"Tests pass locally but fail randomly in CI, find out why"
+],
+[
+4,
+"Decidi se riscrivere il core critico dell'architettura o evolverlo, con rischi e piano"
+],
+[
+0,
+"perfetto grazie"
+],
+[
+0,
+"no"
+]
+],
+"holdout": [
+[
+1,
+"Metti in grassetto il prezzo nella card"
+],
+[
+1,
+"Correggi l'indirizzo della sede nel footer"
+],
+[
+1,
+"Replace the logo alt text"
+],
+[
+1,
+"Set the default timeout constant to 30"
+],
+[
+1,
+"Cancella la riga di log in main.py"
+],
+[
+1,
+"How do I revert the last commit?"
+],
+[
+1,
+"Cambia 'Accedi' in 'Entra' sul pulsante"
+],
+[
+2,
+"Mostra un messaggio di conferma dopo l'invio del modulo"
+],
+[
+2,
+"Add a sort dropdown to the invoices list"
+],
+[
+2,
+"Aggiungi un pulsante per copiare il codice negli appunti"
+],
+[
+2,
+"Write a script that renames all images by date"
+],
+[
+2,
+"Sposta la logica di formattazione prezzi in un helper riutilizzabile"
+],
+[
+2,
+"Support multiple languages in the date picker"
+],
+[
+2,
+"Aggiungi i test per il parser CSV"
+],
+[
+2,
+"Add keyboard navigation to the dropdown"
+],
+[
+3,
+"Implementa il rate limiting sulle rotte pubbliche con Redis"
+],
+[
+3,
+"Webhook signature verification keeps failing, fix it"
+],
+[
+3,
+"Crea lo schema e le relazioni per un gestionale di magazzino"
+],
+[
+3,
+"Sanitize user input to prevent XSS across the forms"
+],
+[
+3,
+"L'importazione di file grandi esaurisce la memoria, risolvi"
+],
+[
+3,
+"Upgrade the project from Vue 2 to Vue 3"
+],
+[
+3,
+"Set up a CI/CD pipeline with staging and rollback"
+],
+[
+3,
+"Collega l'app alle API di Google Calendar"
+],
+[
+4,
+"Sometimes the balance is wrong after concurrent withdrawals"
+],
+[
+4,
+"Il job notturno ogni tanto perde dei record e nei log non c'è niente"
+],
+[
+4,
+"Define how five specialised agents should share context and resolve conflicts"
+],
+[
+4,
+"Scegli tra monolite modulare e architettura distribuita valutando rischi critici e costi a 5 anni"
+],
+[
+0,
+"va bene"
+],
+[
+0,
+"thanks, looks good"
+],
+[
+0,
+"no grazie"
+]
+]
+}

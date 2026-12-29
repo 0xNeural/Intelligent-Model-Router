@@ -1,0 +1,9 @@
+{
+  "name": "imr",
+  "displayName": "Intelligent Model Router",
+  "version": "1.0.0",
+  "description": "Routes each task to the cheapest capable Claude model and escalates only on objective failure.",
+  "author": { "name": "0xNeural" },
+  "repository": "https://github.com/0xNeural/Intelligent-Model-Router",
+  "keywords": ["model-routing", "cost", "tokens", "subagents"]
+}

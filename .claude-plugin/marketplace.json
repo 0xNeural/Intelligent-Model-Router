@@ -1,0 +1,12 @@
+{
+  "name": "intelligent-model-router",
+  "description": "Cost-aware model routing for Claude Code.",
+  "owner": { "name": "0xNeural" },
+  "plugins": [
+    {
+      "name": "imr",
+      "source": "./",
+      "description": "Routes each task to the cheapest capable Claude model and escalates only on objective failure."
+    }
+  ]
+}

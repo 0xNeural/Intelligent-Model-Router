@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 20 }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Agent|Read", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 10 }] }
+    ],
+    "SubagentStart": [
+      { "matcher": "imr:.*", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 10 }] }
+    ],
+    "SubagentStop": [
+      { "matcher": "imr:.*", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 300 }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Agent", "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 10 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/imr.py", "hook"], "timeout": 15 }] }
+    ]
+  }
+}

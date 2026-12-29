@@ -1,0 +1,31 @@
+{
+  "mode": "auto",
+  "trial": { "max_level": 3 },
+  "levels": {
+    "0": { "name": "trial",    "models": ["haiku"],         "effort": "medium", "max_turns": 40, "budget_tokens": 60000,  "max_usd": 0.30 },
+    "1": { "name": "simple",   "models": ["haiku"],         "effort": "low",    "max_turns": 15, "budget_tokens": 15000,  "max_usd": 0.10 },
+    "2": { "name": "standard", "models": ["sonnet"],        "effort": "medium", "max_turns": 30, "budget_tokens": 40000,  "max_usd": 1.00 },
+    "3": { "name": "complex",  "models": ["opus"],          "effort": "medium", "max_turns": 50, "budget_tokens": 100000, "max_usd": 3.00 },
+    "4": { "name": "expert",   "models": ["fable", "opus"], "effort": "xhigh",  "max_turns": 80, "budget_tokens": 200000, "max_usd": 8.00 }
+  },
+  "escalation": { "retries_same_level": 1, "max_escalations": 2, "max_total_usd": 10.0 },
+  "triage": { "model": "haiku", "timeout_s": 12 },
+  "read_guard": { "max_file_kb": 60 },
+  "keywords": {},
+  "log": { "task_chars": 160 },
+  "verify": {},
+  "verify_timeout_s": 240,
+  "cli": {
+    "tools": "Read,Edit,Write,Bash,Grep,Glob",
+    "strict_mcp": true,
+    "permission_mode": "acceptEdits",
+    "timeout_s": 1800
+  },
+  "needs_probe": ["fable"],
+  "prices_per_mtok": {
+    "haiku":  { "in": 0.10, "out": 0.50,  "cache_read": 0.01, "over_100k": 5 },
+    "sonnet": { "in": 2.00, "out": 10.00, "cache_read": 0.10 },
+    "opus":   { "in": 4.00, "out": 20.00, "cache_read": 0.20 },
+    "fable":  { "in": 8.00, "out": 40.00, "cache_read": 0.20 }
+  }
+}

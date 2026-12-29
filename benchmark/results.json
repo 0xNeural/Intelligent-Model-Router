@@ -1,0 +1,2630 @@
+[
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.11081780000000001,
+  "tokens": {
+   "input": 6,
+   "output": 345,
+   "cache_read": 68229,
+   "cache_write": 11281
+  },
+  "seconds": 5.0,
+  "error": "",
+  "session_total": 0.11081780000000001,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.02873219999999997,
+  "tokens": {
+   "input": 8,
+   "output": 306,
+   "cache_read": 80901,
+   "cache_write": 800
+  },
+  "seconds": 4.5,
+  "error": "",
+  "session_total": 0.13954999999999998,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.1136056,
+  "tokens": {
+   "input": 8,
+   "output": 1388,
+   "cache_read": 90228,
+   "cache_write": 8471
+  },
+  "seconds": 13.4,
+  "error": "",
+  "session_total": 0.2531556,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.047704199999999974,
+  "tokens": {
+   "input": 6,
+   "output": 919,
+   "cache_read": 72421,
+   "cache_write": 1852
+  },
+  "seconds": 8.5,
+  "error": "",
+  "session_total": 0.30085979999999996,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.04776360000000002,
+  "tokens": {
+   "input": 6,
+   "output": 1024,
+   "cache_read": 76098,
+   "cache_write": 1505
+  },
+  "seconds": 9.4,
+  "error": "",
+  "session_total": 0.34862339999999997,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.080241,
+  "tokens": {
+   "input": 6,
+   "output": 2035,
+   "cache_read": 79265,
+   "cache_write": 2958
+  },
+  "seconds": 16.8,
+  "error": "",
+  "session_total": 0.4288644,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.09552280000000007,
+  "tokens": {
+   "input": 6,
+   "output": 2532,
+   "cache_read": 85454,
+   "cache_write": 3471
+  },
+  "seconds": 25.2,
+  "error": "",
+  "session_total": 0.5243872,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.059383,
+  "tokens": {
+   "input": 8,
+   "output": 356,
+   "cache_read": 95590,
+   "cache_write": 11562
+  },
+  "seconds": 6.8,
+  "error": "",
+  "session_total": 0.059383,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.017842500000000018,
+  "tokens": {
+   "input": 10,
+   "output": 395,
+   "cache_read": 109085,
+   "cache_write": 741
+  },
+  "seconds": 7.3,
+  "error": "",
+  "session_total": 0.07722550000000002,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.033103999999999995,
+  "tokens": {
+   "input": 10,
+   "output": 1313,
+   "cache_read": 112940,
+   "cache_write": 2165
+  },
+  "seconds": 11.7,
+  "error": "",
+  "session_total": 0.11032950000000001,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0252343,
+  "tokens": {
+   "input": 8,
+   "output": 814,
+   "cache_read": 91183,
+   "cache_write": 1990
+  },
+  "seconds": 6.8,
+  "error": "",
+  "session_total": 0.1355638,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0432071,
+  "tokens": {
+   "input": 10,
+   "output": 1525,
+   "cache_read": 132731,
+   "cache_write": 3666
+  },
+  "seconds": 11.8,
+  "error": "",
+  "session_total": 0.1787709,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.04953939999999998,
+  "tokens": {
+   "input": 8,
+   "output": 2483,
+   "cache_read": 108734,
+   "cache_write": 3455
+  },
+  "seconds": 17.3,
+  "error": "",
+  "session_total": 0.2283103,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.05521960000000001,
+  "tokens": {
+   "input": 8,
+   "output": 2964,
+   "cache_read": 119276,
+   "cache_write": 3409
+  },
+  "seconds": 19.8,
+  "error": "",
+  "session_total": 0.2835299,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0032467200000000002,
+  "tokens": {
+   "input": 6,
+   "output": 389,
+   "cache_read": 69222,
+   "cache_write": 11797
+  },
+  "seconds": 3.6,
+  "error": "",
+  "session_total": 0.0032467200000000002,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.00121829,
+  "tokens": {
+   "input": 6,
+   "output": 402,
+   "cache_read": 82549,
+   "cache_write": 956
+  },
+  "seconds": 3.5,
+  "error": "",
+  "session_total": 0.00446501,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.002531010000000001,
+  "tokens": {
+   "input": 8,
+   "output": 1132,
+   "cache_read": 119321,
+   "cache_write": 3855
+  },
+  "seconds": 6.5,
+  "error": "",
+  "session_total": 0.006996020000000001,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.001589870000000001,
+  "tokens": {
+   "input": 6,
+   "output": 711,
+   "cache_read": 97497,
+   "cache_write": 1294
+  },
+  "seconds": 4.3,
+  "error": "",
+  "session_total": 0.008585890000000002,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.002263049999999999,
+  "tokens": {
+   "input": 6,
+   "output": 1479,
+   "cache_read": 102175,
+   "cache_write": 2506
+  },
+  "seconds": 7.6,
+  "error": "",
+  "session_total": 0.010848940000000001,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.00274104,
+  "tokens": {
+   "input": 8,
+   "output": 1495,
+   "cache_read": 147574,
+   "cache_write": 2585
+  },
+  "seconds": 8.2,
+  "error": "",
+  "session_total": 0.013589980000000002,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.0023754599999999994,
+  "tokens": {
+   "input": 6,
+   "output": 1578,
+   "cache_read": 117126,
+   "cache_write": 2073
+  },
+  "seconds": 8.6,
+  "error": "",
+  "session_total": 0.01596544,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.09315280000000001,
+  "tokens": {
+   "input": 6,
+   "output": 266,
+   "cache_read": 69884,
+   "cache_write": 9229
+  },
+  "seconds": 4.4,
+  "error": "",
+  "session_total": 0.09315280000000001,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.02664240000000001,
+  "tokens": {
+   "input": 8,
+   "output": 280,
+   "cache_read": 80132,
+   "cache_write": 623
+  },
+  "seconds": 3.9,
+  "error": "",
+  "session_total": 0.11979520000000002,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.07635380000000003,
+  "tokens": {
+   "input": 10,
+   "output": 1263,
+   "cache_read": 113069,
+   "cache_write": 3555
+  },
+  "seconds": 12.3,
+  "error": "",
+  "session_total": 0.19614900000000005,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.05772600000000003,
+  "tokens": {
+   "input": 8,
+   "output": 1067,
+   "cache_read": 93450,
+   "cache_write": 2208
+  },
+  "seconds": 9.6,
+  "error": "",
+  "session_total": 0.2538750000000001,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.07323959999999996,
+  "tokens": {
+   "input": 8,
+   "output": 1386,
+   "cache_read": 101238,
+   "cache_write": 3155
+  },
+  "seconds": 12.1,
+  "error": "",
+  "session_total": 0.32711460000000003,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.09213179999999999,
+  "tokens": {
+   "input": 8,
+   "output": 2032,
+   "cache_read": 110539,
+   "cache_write": 3669
+  },
+  "seconds": 17.4,
+  "error": "",
+  "session_total": 0.4192464,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.1161738000000001,
+  "tokens": {
+   "input": 8,
+   "output": 3036,
+   "cache_read": 121549,
+   "cache_write": 3889
+  },
+  "seconds": 29.9,
+  "error": "",
+  "session_total": 0.5354202000000001,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0507952,
+  "tokens": {
+   "input": 8,
+   "output": 356,
+   "cache_read": 97792,
+   "cache_write": 9360
+  },
+  "seconds": 4.4,
+  "error": "",
+  "session_total": 0.0507952,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.01784250000000001,
+  "tokens": {
+   "input": 10,
+   "output": 395,
+   "cache_read": 109085,
+   "cache_write": 741
+  },
+  "seconds": 5.0,
+  "error": "",
+  "session_total": 0.06863770000000001,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0367354,
+  "tokens": {
+   "input": 10,
+   "output": 1529,
+   "cache_read": 113094,
+   "cache_write": 2529
+  },
+  "seconds": 11.3,
+  "error": "",
+  "session_total": 0.10537310000000001,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.022300699999999993,
+  "tokens": {
+   "input": 8,
+   "output": 753,
+   "cache_read": 92067,
+   "cache_write": 1387
+  },
+  "seconds": 6.2,
+  "error": "",
+  "session_total": 0.1276738,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0390596,
+  "tokens": {
+   "input": 10,
+   "output": 1365,
+   "cache_read": 130896,
+   "cache_write": 3075
+  },
+  "seconds": 11.0,
+  "error": "",
+  "session_total": 0.1667334,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.04144419999999999,
+  "tokens": {
+   "input": 8,
+   "output": 2150,
+   "cache_read": 105802,
+   "cache_write": 2337
+  },
+  "seconds": 15.1,
+  "error": "",
+  "session_total": 0.2081776,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.060779,
+  "tokens": {
+   "input": 10,
+   "output": 3042,
+   "cache_read": 153070,
+   "cache_write": 3758
+  },
+  "seconds": 20.1,
+  "error": "",
+  "session_total": 0.2689566,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0027950900000000005,
+  "tokens": {
+   "input": 6,
+   "output": 389,
+   "cache_read": 71599,
+   "cache_write": 9420
+  },
+  "seconds": 3.5,
+  "error": "",
+  "session_total": 0.0027950900000000005,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.00121829,
+  "tokens": {
+   "input": 6,
+   "output": 402,
+   "cache_read": 82549,
+   "cache_write": 956
+  },
+  "seconds": 3.3,
+  "error": "",
+  "session_total": 0.00401338,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0020722099999999997,
+  "tokens": {
+   "input": 8,
+   "output": 1148,
+   "cache_read": 115081,
+   "cache_write": 1733
+  },
+  "seconds": 6.2,
+  "error": "",
+  "session_total": 0.00608559,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0016233800000000007,
+  "tokens": {
+   "input": 6,
+   "output": 852,
+   "cache_read": 91278,
+   "cache_write": 1420
+  },
+  "seconds": 4.8,
+  "error": "",
+  "session_total": 0.007708970000000001,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.00466769,
+  "tokens": {
+   "input": 14,
+   "output": 2501,
+   "cache_read": 236159,
+   "cache_write": 5271
+  },
+  "seconds": 13.1,
+  "error": "",
+  "session_total": 0.012376660000000001,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.00371113,
+  "tokens": {
+   "input": 10,
+   "output": 2104,
+   "cache_read": 191853,
+   "cache_write": 3698
+  },
+  "seconds": 11.2,
+  "error": "",
+  "session_total": 0.01608779,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.004121410000000002,
+  "tokens": {
+   "input": 8,
+   "output": 3210,
+   "cache_read": 166461,
+   "cache_write": 4255
+  },
+  "seconds": 14.2,
+  "error": "",
+  "session_total": 0.020209200000000004,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0963654,
+  "tokens": {
+   "input": 6,
+   "output": 338,
+   "cache_read": 70107,
+   "cache_write": 9445
+  },
+  "seconds": 4.6,
+  "error": "",
+  "session_total": 0.0963654,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.026860400000000006,
+  "tokens": {
+   "input": 8,
+   "output": 284,
+   "cache_read": 80782,
+   "cache_write": 624
+  },
+  "seconds": 4.7,
+  "error": "",
+  "session_total": 0.12322580000000001,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.084806,
+  "tokens": {
+   "input": 10,
+   "output": 1392,
+   "cache_read": 114150,
+   "cache_write": 4262
+  },
+  "seconds": 12.5,
+  "error": "",
+  "session_total": 0.20803180000000002,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.057603600000000005,
+  "tokens": {
+   "input": 8,
+   "output": 1076,
+   "cache_read": 96218,
+   "cache_write": 2101
+  },
+  "seconds": 9.4,
+  "error": "",
+  "session_total": 0.2656354,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.07463999999999998,
+  "tokens": {
+   "input": 8,
+   "output": 1423,
+   "cache_read": 103660,
+   "cache_write": 3177
+  },
+  "seconds": 12.5,
+  "error": "",
+  "session_total": 0.3402754,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.09587859999999998,
+  "tokens": {
+   "input": 8,
+   "output": 2112,
+   "cache_read": 112953,
+   "cache_write": 3877
+  },
+  "seconds": 17.8,
+  "error": "",
+  "session_total": 0.436154,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "opus",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.11566919999999997,
+  "tokens": {
+   "input": 8,
+   "output": 2816,
+   "cache_read": 124666,
+   "cache_write": 4298
+  },
+  "seconds": 27.1,
+  "error": "",
+  "session_total": 0.5518232,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0508452,
+  "tokens": {
+   "input": 8,
+   "output": 361,
+   "cache_read": 97792,
+   "cache_write": 9360
+  },
+  "seconds": 4.8,
+  "error": "",
+  "session_total": 0.0508452,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.017894,
+  "tokens": {
+   "input": 10,
+   "output": 398,
+   "cache_read": 109100,
+   "cache_write": 746
+  },
+  "seconds": 5.1,
+  "error": "",
+  "session_total": 0.0687392,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.033056699999999994,
+  "tokens": {
+   "input": 10,
+   "output": 1299,
+   "cache_read": 113027,
+   "cache_write": 2186
+  },
+  "seconds": 9.1,
+  "error": "",
+  "session_total": 0.1017959,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.023990499999999998,
+  "tokens": {
+   "input": 8,
+   "output": 856,
+   "cache_read": 91225,
+   "cache_write": 1573
+  },
+  "seconds": 6.8,
+  "error": "",
+  "session_total": 0.1257864,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.03880190000000003,
+  "tokens": {
+   "input": 10,
+   "output": 1378,
+   "cache_read": 130019,
+   "cache_write": 3000
+  },
+  "seconds": 10.3,
+  "error": "",
+  "session_total": 0.16458830000000002,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.04568639999999999,
+  "tokens": {
+   "input": 8,
+   "output": 2250,
+   "cache_read": 105784,
+   "cache_write": 3148
+  },
+  "seconds": 15.5,
+  "error": "",
+  "session_total": 0.2102747,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "sonnet",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.056550099999999964,
+  "tokens": {
+   "input": 8,
+   "output": 3045,
+   "cache_read": 115241,
+   "cache_write": 3640
+  },
+  "seconds": 19.5,
+  "error": "",
+  "session_total": 0.2668248,
+  "models": [
+   "claude-sonnet-5-6"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.00275468,
+  "tokens": {
+   "input": 6,
+   "output": 336,
+   "cache_read": 71548,
+   "cache_write": 9353
+  },
+  "seconds": 3.3,
+  "error": "",
+  "session_total": 0.00275468,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0011794400000000003,
+  "tokens": {
+   "input": 6,
+   "output": 344,
+   "cache_read": 82324,
+   "cache_write": 918
+  },
+  "seconds": 3.1,
+  "error": "",
+  "session_total": 0.00393412,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0021753300000000005,
+  "tokens": {
+   "input": 8,
+   "output": 1311,
+   "cache_read": 114643,
+   "cache_write": 1863
+  },
+  "seconds": 6.7,
+  "error": "",
+  "session_total": 0.006109450000000001,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0023173299999999994,
+  "tokens": {
+   "input": 10,
+   "output": 908,
+   "cache_read": 153013,
+   "cache_write": 1661
+  },
+  "seconds": 5.6,
+  "error": "",
+  "session_total": 0.00842678,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0037782600000000003,
+  "tokens": {
+   "input": 12,
+   "output": 1791,
+   "cache_read": 202436,
+   "cache_write": 4286
+  },
+  "seconds": 9.8,
+  "error": "",
+  "session_total": 0.01220504,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.004606609999999997,
+  "tokens": {
+   "input": 14,
+   "output": 2235,
+   "cache_read": 264531,
+   "cache_write": 4212
+  },
+  "seconds": 12.7,
+  "error": "",
+  "session_total": 0.016811649999999997,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "haiku",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.003853610000000004,
+  "tokens": {
+   "input": 8,
+   "output": 2858,
+   "cache_read": 165861,
+   "cache_write": 3826
+  },
+  "seconds": 14.3,
+  "error": "",
+  "session_total": 0.02066526,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.090931,
+  "tokens": {
+   "input": 4,
+   "output": 281,
+   "cache_read": 43835,
+   "cache_write": 9566
+  },
+  "seconds": 4.4,
+  "error": "",
+  "session_total": 0.090931,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.026949799999999996,
+  "tokens": {
+   "input": 8,
+   "output": 284,
+   "cache_read": 81149,
+   "cache_write": 626
+  },
+  "seconds": 5.0,
+  "error": "",
+  "session_total": 0.1178808,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.04554568499999999,
+  "tokens": {
+   "input": 14,
+   "output": 3633,
+   "cache_read": 92262,
+   "cache_write": 6610
+  },
+  "seconds": 22.2,
+  "error": "",
+  "session_total": 0.16342648499999998,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.04419563500000001,
+  "tokens": {
+   "input": 10,
+   "output": 2793,
+   "cache_read": 78850,
+   "cache_write": 6446
+  },
+  "seconds": 17.2,
+  "error": "",
+  "session_total": 0.20762212,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.05365086999999999,
+  "tokens": {
+   "input": 18,
+   "output": 5718,
+   "cache_read": 134286,
+   "cache_write": 14472
+  },
+  "seconds": 30.8,
+  "error": "",
+  "session_total": 0.26127299,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.07155012999999999,
+  "tokens": {
+   "input": 32,
+   "output": 10942,
+   "cache_read": 257182,
+   "cache_write": 19093
+  },
+  "seconds": 56.1,
+  "error": "",
+  "session_total": 0.33282312,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.1334788,
+  "tokens": {
+   "input": 8,
+   "output": 2733,
+   "cache_read": 111934,
+   "cache_write": 7050
+  },
+  "seconds": 26.9,
+  "error": "",
+  "session_total": 0.46630192,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 0,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031588,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1486
+  }
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0028246799999999996,
+  "tokens": {
+   "input": 6,
+   "output": 373,
+   "cache_read": 72138,
+   "cache_write": 9581
+  },
+  "seconds": 3.7,
+  "error": "",
+  "session_total": 0.0028246799999999996,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0011901099999999994,
+  "tokens": {
+   "input": 6,
+   "output": 403,
+   "cache_read": 83061,
+   "cache_write": 787
+  },
+  "seconds": 3.8,
+  "error": "",
+  "session_total": 0.004014789999999999,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0031065650000000004,
+  "tokens": {
+   "input": 14,
+   "output": 2659,
+   "cache_read": 93334,
+   "cache_write": 5808
+  },
+  "seconds": 15.1,
+  "error": "",
+  "session_total": 0.007121354999999999,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0027443050000000007,
+  "tokens": {
+   "input": 12,
+   "output": 2335,
+   "cache_read": 86518,
+   "cache_write": 4883
+  },
+  "seconds": 13.0,
+  "error": "",
+  "session_total": 0.00986566,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0040502349999999975,
+  "tokens": {
+   "input": 18,
+   "output": 3531,
+   "cache_read": 119601,
+   "cache_write": 7808
+  },
+  "seconds": 18.3,
+  "error": "",
+  "session_total": 0.013915894999999998,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.004138950000000002,
+  "tokens": {
+   "input": 16,
+   "output": 3599,
+   "cache_read": 116945,
+   "cache_write": 8371
+  },
+  "seconds": 18.6,
+  "error": "",
+  "session_total": 0.018054845,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.13790377999999998,
+  "tokens": {
+   "input": 14,
+   "output": 5142,
+   "cache_read": 113068,
+   "cache_write": 10954
+  },
+  "seconds": 44.3,
+  "error": "",
+  "session_total": 0.155958625,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 0,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031628,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1488
+  }
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000717,
+  "tokens": {
+   "input": 6,
+   "output": 411,
+   "cache_read": 24800,
+   "cache_write": 1315
+  },
+  "seconds": 4.0,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000688,
+  "tokens": {
+   "input": 6,
+   "output": 335,
+   "cache_read": 24754,
+   "cache_write": 1364
+  },
+  "seconds": 3.7,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0025802,
+  "tokens": {
+   "input": 14,
+   "output": 2161,
+   "cache_read": 65028,
+   "cache_write": 3449
+  },
+  "seconds": 12.8,
+  "error": "",
+  "triage": 0.00015819999999999983,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0027326800000000004,
+  "tokens": {
+   "input": 16,
+   "output": 2043,
+   "cache_read": 76931,
+   "cache_write": 3915
+  },
+  "seconds": 13.2,
+  "error": "",
+  "triage": 0.00015768000000000032,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.002739,
+  "tokens": {
+   "input": 12,
+   "output": 2115,
+   "cache_read": 59636,
+   "cache_write": 5419
+  },
+  "seconds": 10.6,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.002428,
+  "tokens": {
+   "input": 10,
+   "output": 2237,
+   "cache_read": 46453,
+   "cache_write": 4218
+  },
+  "seconds": 11.3,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 0,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.131637,
+  "tokens": {
+   "input": 10,
+   "output": 2797,
+   "cache_read": 50084,
+   "cache_write": 8205
+  },
+  "seconds": 27.6,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L4:opus:ok"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.088723,
+  "tokens": {
+   "input": 4,
+   "output": 221,
+   "cache_read": 43835,
+   "cache_write": 9440
+  },
+  "seconds": 3.9,
+  "error": "",
+  "session_total": 0.088723,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.026730000000000004,
+  "tokens": {
+   "input": 8,
+   "output": 272,
+   "cache_read": 80810,
+   "cache_write": 637
+  },
+  "seconds": 3.9,
+  "error": "",
+  "session_total": 0.115453,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.039274119999999996,
+  "tokens": {
+   "input": 18,
+   "output": 3710,
+   "cache_read": 112130,
+   "cache_write": 7676
+  },
+  "seconds": 22.6,
+  "error": "",
+  "session_total": 0.15472712,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.04303473000000002,
+  "tokens": {
+   "input": 16,
+   "output": 3638,
+   "cache_read": 104079,
+   "cache_write": 7681
+  },
+  "seconds": 20.7,
+  "error": "",
+  "session_total": 0.19776185000000002,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.06203146500000001,
+  "tokens": {
+   "input": 24,
+   "output": 9568,
+   "cache_read": 201056,
+   "cache_write": 19475
+  },
+  "seconds": 47.8,
+  "error": "",
+  "session_total": 0.259793315,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.07076404000000003,
+  "tokens": {
+   "input": 24,
+   "output": 12274,
+   "cache_read": 199492,
+   "cache_write": 21274
+  },
+  "seconds": 58.6,
+  "error": "",
+  "session_total": 0.33055735500000005,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.15115699999999999,
+  "tokens": {
+   "input": 8,
+   "output": 3056,
+   "cache_read": 112545,
+   "cache_write": 8437
+  },
+  "seconds": 30.6,
+  "error": "",
+  "session_total": 0.48171435500000004,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 1,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031588,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1486
+  }
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.00283118,
+  "tokens": {
+   "input": 6,
+   "output": 386,
+   "cache_read": 72138,
+   "cache_write": 9581
+  },
+  "seconds": 3.8,
+  "error": "",
+  "session_total": 0.00283118,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0011950500000000005,
+  "tokens": {
+   "input": 6,
+   "output": 408,
+   "cache_read": 83085,
+   "cache_write": 798
+  },
+  "seconds": 3.6,
+  "error": "",
+  "session_total": 0.00402623,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.002865949999999999,
+  "tokens": {
+   "input": 16,
+   "output": 2353,
+   "cache_read": 98850,
+   "cache_write": 4729
+  },
+  "seconds": 14.7,
+  "error": "",
+  "session_total": 0.0068921799999999995,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0024306650000000003,
+  "tokens": {
+   "input": 12,
+   "output": 1886,
+   "cache_read": 85519,
+   "cache_write": 4269
+  },
+  "seconds": 11.6,
+  "error": "",
+  "session_total": 0.009322845,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0048264350000000004,
+  "tokens": {
+   "input": 18,
+   "output": 4256,
+   "cache_read": 130766,
+   "cache_write": 10153
+  },
+  "seconds": 21.1,
+  "error": "",
+  "session_total": 0.01414928,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.0041942349999999975,
+  "tokens": {
+   "input": 14,
+   "output": 4076,
+   "cache_read": 103731,
+   "cache_write": 7889
+  },
+  "seconds": 18.9,
+  "error": "",
+  "session_total": 0.018343514999999998,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.16496331000000003,
+  "tokens": {
+   "input": 14,
+   "output": 6138,
+   "cache_read": 115314,
+   "cache_write": 12878
+  },
+  "seconds": 48.9,
+  "error": "",
+  "session_total": 0.18330682500000003,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 1,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031628,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1488
+  }
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000718,
+  "tokens": {
+   "input": 6,
+   "output": 412,
+   "cache_read": 24800,
+   "cache_write": 1315
+  },
+  "seconds": 4.1,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000738,
+  "tokens": {
+   "input": 6,
+   "output": 407,
+   "cache_read": 24810,
+   "cache_write": 1427
+  },
+  "seconds": 3.8,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0024771999999999997,
+  "tokens": {
+   "input": 16,
+   "output": 1849,
+   "cache_read": 75039,
+   "cache_write": 3214
+  },
+  "seconds": 12.0,
+  "error": "",
+  "triage": 0.00015819999999999983,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0023076800000000003,
+  "tokens": {
+   "input": 12,
+   "output": 1822,
+   "cache_read": 55428,
+   "cache_write": 3418
+  },
+  "seconds": 11.3,
+  "error": "",
+  "triage": 0.00015768000000000032,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.001922,
+  "tokens": {
+   "input": 10,
+   "output": 1559,
+   "cache_read": 44893,
+   "cache_write": 3464
+  },
+  "seconds": 9.1,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.002588,
+  "tokens": {
+   "input": 10,
+   "output": 1857,
+   "cache_read": 51185,
+   "cache_write": 5734
+  },
+  "seconds": 9.8,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 1,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.133744,
+  "tokens": {
+   "input": 8,
+   "output": 2709,
+   "cache_read": 39618,
+   "cache_write": 8951
+  },
+  "seconds": 23.3,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L4:opus:ok"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0981948,
+  "tokens": {
+   "input": 6,
+   "output": 325,
+   "cache_read": 70634,
+   "cache_write": 9693
+  },
+  "seconds": 4.7,
+  "error": "",
+  "session_total": 0.0981948,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.026807200000000003,
+  "tokens": {
+   "input": 8,
+   "output": 276,
+   "cache_read": 81516,
+   "cache_write": 619
+  },
+  "seconds": 4.4,
+  "error": "",
+  "session_total": 0.125002,
+  "models": [
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.11848855999999997,
+  "tokens": {
+   "input": 26,
+   "output": 131684,
+   "cache_read": 162763,
+   "cache_write": 12050
+  },
+  "seconds": 367.6,
+  "error": "",
+  "session_total": 0.24349055999999997,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.04297403999999999,
+  "tokens": {
+   "input": 18,
+   "output": 3883,
+   "cache_read": 119358,
+   "cache_write": 8216
+  },
+  "seconds": 22.6,
+  "error": "",
+  "session_total": 0.28646459999999996,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.05320519499999998,
+  "tokens": {
+   "input": 24,
+   "output": 5883,
+   "cache_read": 173631,
+   "cache_write": 13010
+  },
+  "seconds": 32.4,
+  "error": "",
+  "session_total": 0.33966979499999994,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.06786762499999993,
+  "tokens": {
+   "input": 24,
+   "output": 11917,
+   "cache_read": 188079,
+   "cache_write": 18065
+  },
+  "seconds": 57.9,
+  "error": "",
+  "session_total": 0.4075374199999999,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.11692720000000006,
+  "tokens": {
+   "input": 8,
+   "output": 2662,
+   "cache_read": 111716,
+   "cache_write": 5164
+  },
+  "seconds": 24.6,
+  "error": "",
+  "session_total": 0.5244646199999999,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-opus",
+  "rep": 2,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031588,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1486
+  }
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0028246799999999996,
+  "tokens": {
+   "input": 6,
+   "output": 373,
+   "cache_read": 72138,
+   "cache_write": 9581
+  },
+  "seconds": 3.6,
+  "error": "",
+  "session_total": 0.0028246799999999996,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.0011876099999999995,
+  "tokens": {
+   "input": 6,
+   "output": 398,
+   "cache_read": 83061,
+   "cache_write": 787
+  },
+  "seconds": 3.3,
+  "error": "",
+  "session_total": 0.004012289999999999,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0027488800000000004,
+  "tokens": {
+   "input": 12,
+   "output": 2276,
+   "cache_read": 84148,
+   "cache_write": 5230
+  },
+  "seconds": 12.4,
+  "error": "",
+  "session_total": 0.0067611699999999995,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0031963399999999998,
+  "tokens": {
+   "input": 12,
+   "output": 2410,
+   "cache_read": 91699,
+   "cache_write": 7588
+  },
+  "seconds": 13.0,
+  "error": "",
+  "session_total": 0.00995751,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.005150960000000001,
+  "tokens": {
+   "input": 22,
+   "output": 4377,
+   "cache_read": 153506,
+   "cache_write": 10303
+  },
+  "seconds": 21.3,
+  "error": "",
+  "session_total": 0.01510847,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.004287879999999999,
+  "tokens": {
+   "input": 16,
+   "output": 3792,
+   "cache_read": 118918,
+   "cache_write": 8482
+  },
+  "seconds": 17.8,
+  "error": "",
+  "session_total": 0.01939635,
+  "models": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.13688586,
+  "tokens": {
+   "input": 12,
+   "output": 5013,
+   "cache_read": 103662,
+   "cache_write": 12908
+  },
+  "seconds": 42.6,
+  "error": "",
+  "session_total": 0.15628221,
+  "models": [
+   "claude-haiku-5-5",
+   "claude-opus-5-6"
+  ]
+ },
+ {
+  "arm": "imr-haiku",
+  "rep": 2,
+  "task": "(triage)",
+  "level": 0,
+  "pass": true,
+  "seconds": 0,
+  "usd": 0.00031628,
+  "tokens": {
+   "input": 4,
+   "output": 6,
+   "cache_read": 1528,
+   "cache_write": 1488
+  }
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "typo",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000727,
+  "tokens": {
+   "input": 6,
+   "output": 431,
+   "cache_read": 24800,
+   "cache_write": 1316
+  },
+  "seconds": 3.7,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "css",
+  "level": 1,
+  "pass": true,
+  "usd": 0.000697,
+  "tokens": {
+   "input": 6,
+   "output": 353,
+   "cache_read": 24754,
+   "cache_write": 1364
+  },
+  "seconds": 3.5,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L1:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "coupon",
+  "level": 2,
+  "pass": true,
+  "usd": 0.0016802,
+  "tokens": {
+   "input": 10,
+   "output": 1235,
+   "cache_read": 43919,
+   "cache_write": 2324
+  },
+  "seconds": 8.7,
+  "error": "",
+  "triage": 0.00015820000000000005,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "helper",
+  "level": 2,
+  "pass": true,
+  "usd": 0.00171168,
+  "tokens": {
+   "input": 8,
+   "output": 1331,
+   "cache_read": 34774,
+   "cache_write": 2699
+  },
+  "seconds": 8.5,
+  "error": "",
+  "triage": 0.00015767999999999989,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "report",
+  "level": 3,
+  "pass": true,
+  "usd": 0.003099,
+  "tokens": {
+   "input": 16,
+   "output": 2556,
+   "cache_read": 81545,
+   "cache_write": 5019
+  },
+  "seconds": 14.1,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "sqli",
+  "level": 3,
+  "pass": true,
+  "usd": 0.001776,
+  "tokens": {
+   "input": 10,
+   "output": 1361,
+   "cache_read": 44977,
+   "cache_write": 3225
+  },
+  "seconds": 7.5,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L0:haiku:ok"
+  ]
+ },
+ {
+  "arm": "imr-cli",
+  "rep": 2,
+  "task": "race",
+  "level": 4,
+  "pass": true,
+  "usd": 0.108898,
+  "tokens": {
+   "input": 6,
+   "output": 2721,
+   "cache_read": 26148,
+   "cache_write": 6153
+  },
+  "seconds": 24.3,
+  "error": "",
+  "triage": 0.0,
+  "models": [
+   "L4:opus:ok"
+  ]
+ }
+]
